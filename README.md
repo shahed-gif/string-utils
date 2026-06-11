@@ -5,8 +5,8 @@ A small collection of Python string utility functions.
 ## Functions
 
 - `reverse_string(s)` — Reverses a string
-- `is_palindrome(s)` — Checks wether a string is a palindrome
-- `count_vowels(s)` — Counts the number of vowles in a string
+- `is_palindrome(s)` — Checks whether a string is a palindrome
+- `count_vowels(s)` — Counts the number of vowels in a string
 
 ## Usage
 
